@@ -1,0 +1,30 @@
+[server]
+port = 8080
+https = false
+frontend_origin = http://localhost:5173
+
+[database]
+# MySQL: root:<password>@tcp(localhost:3306)/ai_education?parseTime=true&loc=Local
+# SQLite: file:edumind.db?cache=shared&mode=rwc
+dsn = root:YOUR_MYSQL_PASSWORD@tcp(localhost:3306)/ai_education?parseTime=true&loc=Local
+
+[ai]
+# provider: gemini | claude | openai
+provider = gemini
+gemini_api_key = YOUR_GEMINI_API_KEY
+claude_api_key = YOUR_CLAUDE_API_KEY
+openai_api_key = YOUR_OPENAI_API_KEY
+
+[auth]
+# Generate with: openssl rand -hex 32
+jwt_secret = YOUR_64_CHAR_HEX_SECRET
+access_token_expiry = 15m
+refresh_token_expiry = 168h
+
+[google]
+client_id     = YOUR_GOOGLE_OAUTH_CLIENT_ID
+client_secret = YOUR_GOOGLE_OAUTH_CLIENT_SECRET
+redirect_url  = http://localhost:8080/auth/google/callback
+
+[chat]
+supported_languages = en,hi,ta

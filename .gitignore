@@ -1,0 +1,31 @@
+# Go
+server.exe
+*.exe
+*.test
+*.out
+
+# Config with secrets — copy config.ini.example instead
+config.ini
+
+# Books (large PDFs — not tracked in git)
+books/
+
+# Python download scripts output
+__pycache__/
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kiro
+.kiro/
